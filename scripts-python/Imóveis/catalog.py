@@ -1,0 +1,2 @@
+CA4204 = {'name': 'CA4204', 'moeda': 'R$', 'preco': 1500000, 'pais': 'Brasil', 'estado': 'Minas Gerais', 'cidade': 'Belo Horizonte', 'bairro': 'Venda Nova', 'rua': 'Santa Cruz', 'numero': 228, 'comodos': 4, 'quartos': 3, 'suites': 1, 'banheiros': 3}
+LE1303 = {'name': 'LE1303', 'moeda': 'R$', 'preco': 600000, 'pais': 'Brasil', 'estado': 'Minas Gerais', 'cidade': 'Belo Horizonte', 'bairro': 'Venda Nova', 'rua': 'Santa Cruz', 'numero': 137, 'comodos': 4, 'quartos': 3, 'suites': 1, 'banheiros': 2}

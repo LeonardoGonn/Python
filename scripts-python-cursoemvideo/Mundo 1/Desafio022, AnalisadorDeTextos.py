@@ -1,0 +1,11 @@
+Name = input('Insira seu nome completo.')
+Splitname = Name.split()
+Joiname = ''.join(Splitname)
+
+print(f'O Nome insirido foi: {Name}.')
+print(f'Este nome possui {len(Joiname)} letras.')
+print(f'O Nome é começado com {Splitname[0]}, que contém ao todo, {len(Splitname[0])} letras.')
+print(f'O nome digitado capitalizado é: {Name.capitalize()}.')
+print(f'Na formatação correta é: {Name.title()}.')
+print(f'Ao transformar em letras maiúsculas obtemos: {Name.upper()}.')
+print(f'E em letras minúsculas: {Name.lower()}.')

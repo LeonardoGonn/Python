@@ -1,0 +1,1 @@
+# Uma variável é imutável, menos em caso como o random.shuffle, por exemplo, que embaralha a lista

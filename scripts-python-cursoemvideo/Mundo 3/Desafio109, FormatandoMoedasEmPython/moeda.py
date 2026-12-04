@@ -1,0 +1,56 @@
+def aumentar(n, add, formato=False):
+    """
+    -> Aumenta a quantia informada na porcentagem inserida.
+    :param n: número no qual será feito a operação;
+    :param add:
+    :param formato: valor booleano para formatar ou não a quantia com moeda();
+    :return: retorna o resultado da operação formatado ou não.
+    """
+    res = n*((add/100)+1)
+    return res if formato is False else moeda(res)
+
+
+def diminuir(n, sub, formato=False):
+    """
+    -> Diminui a quantia informada na porcentagem inserida.
+    :param n: número no qual será feito a operação;
+    :param sub:
+    :param formato: valor booleano para formatar ou não a quantia com moeda();
+    :return: retorna o resultado da operação formatado ou não.
+    """
+    res = -1*n*((sub/100)-1)
+    return res if formato is False else moeda(res)
+
+
+def dobro(n, formato=False):
+    """
+    -> Duplica a quantia informada.
+    :param n: número no qual será feito a operação;
+    :param formato: valor booleano para formatar ou não a quantia com moeda();
+    :return: retorna o resultado da operação formatado ou não.
+    """
+    res = n*2
+    return res if formato is False else moeda(res)
+
+
+def metade(n, formato=False):
+    """
+    -> Divide a quantia informada pela metade.
+    :param n: número no qual será feito a operação;
+    :param formato: valor booleano para formatar ou não a quantia com moeda();
+    :return: retorna o resultado da operação formatado ou não.
+    """
+    res = n/2
+    return res if formato is False else moeda(res)
+
+
+def moeda(value, coin="R$"):
+    """
+    -> Formata uma quantia monetária para '(moeda/coin) (valor com 2 números decimais)
+    :param value: valor a ser formatado;
+    :param coin: moeda em que o será formatado;
+    :return: retorna o resultado da operação formatado ou não.
+    """
+    res = f'{coin} {value:.2f}'.replace('.', ',')
+    return res
+

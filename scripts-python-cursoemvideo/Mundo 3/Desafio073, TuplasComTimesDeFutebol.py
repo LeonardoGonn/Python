@@ -1,0 +1,6 @@
+top20 = ('Corinthians', 'Palmeiras', 'Santos', 'Grêmio', 'Cruzeiro', 'Flamengo', 'Vasco', 'Chapecoense',  'Atlético', 'Botafogo', 'Atlético-PR', 'Bahia', 'São Paulo', 'Fluminense', 'Sport Recife',  'FC Vitória', 'Coritiba', 'Avaí', 'Ponte Preta', 'Atlético-GO')
+print(f'Lista de times do brasileirão: {top20}')
+print(f'Os 5 primeiros times são: {top20[:5]}')
+print(f'Os 4 últimos times são {top20[-4:]}')
+print(f'Times em ordem alfabética: {sorted(top20)}')
+print(f'Chapecoense está na {top20.index('Chapecoense')+1}° posição')
