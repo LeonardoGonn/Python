@@ -1,5 +1,5 @@
 temcomida = True
-frangos = 100
+frangos = 50
 
 while temcomida:
     frangos -= 1
